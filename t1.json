@@ -2,8 +2,17 @@
   "spider": "",
   "sites": [
     {
+      "key": "金鹰影视",
+      "name": "[4141KB/s|1397ms|稳] 金鹰影视",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "🎀红牛┃采集",
-      "name": "[3726KB/s|1374ms|稳] 🎀红牛┃采集",
+      "name": "[2645KB/s|2306ms|稳] 🎀红牛┃采集",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
@@ -12,7 +21,7 @@
     },
     {
       "key": "如意资源网",
-      "name": "[2782KB/s|637ms|稳] 如意资源网",
+      "name": "[2039KB/s|727ms|稳] 如意资源网",
       "type": 0,
       "api": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
@@ -20,17 +29,17 @@
       "filterable": 0
     },
     {
-      "key": "aqy",
-      "name": "[2122KB/s|1334ms|稳] aqy",
+      "key": "iKun资源",
+      "name": "[1215KB/s|365ms|稳] iKun资源",
       "type": 0,
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "采集视频3",
-      "name": "[1929KB/s|247ms|稳] 采集视频3",
+      "name": "[859KB/s|407ms|稳] 采集视频3",
       "type": 1,
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -38,17 +47,17 @@
       "filterable": 0
     },
     {
-      "key": "淫水机资源(已修复)",
-      "name": "[1686KB/s|336ms|稳] 淫水机资源(已修复)",
+      "key": "杏吧资源",
+      "name": "[786KB/s|554ms|稳] 杏吧资源",
       "type": 0,
-      "api": "https://www.xrbsp.com/api/xml.php",
+      "api": "https://xingba222.com/api.php/provide/vod/at/xml",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "IK",
-      "name": "[1398KB/s|331ms|稳] IK",
+      "key": "💥丨爱看2k丨微广",
+      "name": "[768KB/s|93ms|稳] 💥丨爱看2k丨微广",
       "type": 1,
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
       "searchable": 1,
@@ -56,37 +65,28 @@
       "filterable": 0
     },
     {
-      "key": "香奶儿资源(已修复)",
-      "name": "[1229KB/s|264ms|稳] 香奶儿资源(已修复)",
-      "type": 0,
-      "api": "https://www.gdlsp.com/api/xml.php",
+      "key": "🦚360┃采集",
+      "name": "[764KB/s|1050ms|稳] 🦚360┃采集",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "美少女资源(已修复)",
-      "name": "[934KB/s|209ms|稳] 美少女资源(已修复)",
-      "type": 0,
-      "api": "https://www.msnii.com/api/xml.php",
+      "key": "360┃直连",
+      "name": "[751KB/s|1336ms|稳] 360┃直连",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "🔞鲨鱼影视",
-      "name": "[832KB/s|540ms|稳] 🔞鲨鱼影视",
-      "type": 0,
-      "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "杏吧资源",
-      "name": "[819KB/s|541ms|稳] 杏吧资源",
-      "type": 0,
-      "api": "https://xingba222.com/api.php/provide/vod/at/xml",
+      "key": "360",
+      "name": "[721KB/s|1063ms|稳] 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
