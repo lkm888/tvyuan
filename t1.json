@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "金鹰资源",
-      "name": "[2369KB/s|1248ms|稳] 金鹰资源",
+      "name": "[6733KB/s|939ms|稳] 金鹰资源",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
       "searchable": 1,
@@ -11,17 +11,8 @@
       "filterable": 0
     },
     {
-      "key": "影视 • 魔都",
-      "name": "[1957KB/s|488ms|稳] 影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "爱奇艺资源",
-      "name": "[479KB/s|480ms|中] 爱奇艺资源",
+      "name": "[2897KB/s|1130ms|稳] 爱奇艺资源",
       "type": 1,
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -29,17 +20,44 @@
       "filterable": 0
     },
     {
-      "key": "影视 • 360",
-      "name": "[211KB/s|880ms|中] 影视 • 360",
+      "key": "茅台资源",
+      "name": "[1583KB/s|354ms|稳] 茅台资源",
+      "type": 0,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "影视 • 魔都",
+      "name": "[1548KB/s|434ms|稳] 影视 • 魔都",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "猫眼资源",
+      "name": "[1262KB/s|218ms|稳] 猫眼资源",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "360资源ZZ",
+      "name": "[316KB/s|1822ms|中] 360资源ZZ",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "360资源",
-      "name": "[205KB/s|810ms|中] 360资源",
+      "name": "[221KB/s|890ms|中] 360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -48,7 +66,7 @@
     },
     {
       "key": "🦚360┃采集",
-      "name": "[203KB/s|818ms|中] 🦚360┃采集",
+      "name": "[221KB/s|898ms|中] 🦚360┃采集",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
@@ -56,10 +74,10 @@
       "filterable": 0
     },
     {
-      "key": "360资源ZZ",
-      "name": "[38KB/s|2118ms|慢] 360资源ZZ",
+      "key": "影视 • 360",
+      "name": "[210KB/s|879ms|中] 影视 • 360",
       "type": 1,
-      "api": "https://360zyzz.com/api.php/provide/vod",
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
