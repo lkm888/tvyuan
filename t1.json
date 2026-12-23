@@ -2,8 +2,17 @@
   "spider": "",
   "sites": [
     {
-      "key": "淫水机资源(已修复)",
-      "name": "[1810KB/s|217ms|稳] 淫水机资源(已修复)",
+      "key": "影视 • 魔都",
+      "name": "[1463KB/s|486ms|稳] 影视 • 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "淫水机",
+      "name": "[1291KB/s|309ms|稳] 淫水机",
       "type": 0,
       "api": "https://www.xrbsp.com/api/xml.php",
       "searchable": 1,
@@ -11,8 +20,8 @@
       "filterable": 0
     },
     {
-      "key": "美少女资源(已修复)",
-      "name": "[1616KB/s|421ms|稳] 美少女资源(已修复)",
+      "key": "美少女",
+      "name": "[1125KB/s|289ms|稳] 美少女",
       "type": 0,
       "api": "https://www.msnii.com/api/xml.php",
       "searchable": 1,
@@ -20,8 +29,17 @@
       "filterable": 0
     },
     {
+      "key": "香奶儿",
+      "name": "[1069KB/s|238ms|稳] 香奶儿",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "🔞鲨鱼影视",
-      "name": "[1350KB/s|416ms|稳] 🔞鲨鱼影视",
+      "name": "[1052KB/s|503ms|稳] 🔞鲨鱼影视",
       "type": 0,
       "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
       "searchable": 1,
@@ -29,8 +47,17 @@
       "filterable": 0
     },
     {
+      "key": "杏吧资源",
+      "name": "[1040KB/s|456ms|稳] 杏吧资源",
+      "type": 0,
+      "api": "https://xingba222.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "🔞PGX电影",
-      "name": "[1156KB/s|293ms|稳] 🔞PGX电影",
+      "name": "[831KB/s|355ms|稳] 🔞PGX电影",
       "type": 0,
       "api": "https://www.pgxdy.com/api/xml.php",
       "searchable": 1,
@@ -38,35 +65,17 @@
       "filterable": 0
     },
     {
-      "key": "🦚360┃采集",
-      "name": "[1140KB/s|743ms|稳] 🦚360┃采集",
+      "key": "茅台资源",
+      "name": "[679KB/s|640ms|稳] 茅台资源",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "采集视频3",
-      "name": "[1136KB/s|443ms|稳] 采集视频3",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "IK",
-      "name": "[1129KB/s|445ms|稳] IK",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "360资源",
-      "name": "[1117KB/s|719ms|稳] 360资源",
+      "name": "[314KB/s|1774ms|中] 360资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
@@ -74,19 +83,10 @@
       "filterable": 0
     },
     {
-      "key": "影视 • 360",
-      "name": "[1100KB/s|706ms|稳] 影视 • 360",
+      "key": "🦚360┃采集",
+      "name": "[304KB/s|1124ms|中] 🦚360┃采集",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "茅台资源",
-      "name": "[891KB/s|614ms|稳] 茅台资源",
-      "type": 1,
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
+      "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
