@@ -2,35 +2,26 @@
   "spider": "",
   "sites": [
     {
-      "key": "🎀红牛┃采集",
-      "name": "[1978KB/s|3208ms|稳] 🎀红牛┃采集",
+      "key": "💥丨爱看2k丨微广",
+      "name": "[1609KB/s|330ms|稳] 💥丨爱看2k丨微广",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "影视 • 魔都",
-      "name": "[1501KB/s|585ms|稳] 影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "茅台资源",
-      "name": "[1415KB/s|579ms|稳] 茅台资源",
-      "type": 1,
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
+      "key": "aqy",
+      "name": "[1316KB/s|1404ms|稳] aqy",
+      "type": 0,
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "🔞PGX电影",
-      "name": "[1273KB/s|277ms|稳] 🔞PGX电影",
+      "name": "[1250KB/s|238ms|稳] 🔞PGX电影",
       "type": 0,
       "api": "https://www.pgxdy.com/api/xml.php",
       "searchable": 1,
@@ -38,26 +29,17 @@
       "filterable": 0
     },
     {
-      "key": "杏吧资源",
-      "name": "[1189KB/s|488ms|稳] 杏吧资源",
-      "type": 0,
-      "api": "https://xingba222.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "🔞鲨鱼影视",
-      "name": "[1113KB/s|639ms|稳] 🔞鲨鱼影视",
-      "type": 0,
-      "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
+      "key": "🐝索尼资源",
+      "name": "[1161KB/s|480ms|稳] 🐝索尼资源",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
       "key": "影视 • 率率[直连]",
-      "name": "[981KB/s|426ms|稳] 影视 • 率率[直连]",
+      "name": "[1110KB/s|347ms|稳] 影视 • 率率[直连]",
       "type": 1,
       "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
@@ -65,8 +47,17 @@
       "filterable": 0
     },
     {
+      "key": "🔞鲨鱼影视",
+      "name": "[1083KB/s|409ms|稳] 🔞鲨鱼影视",
+      "type": 0,
+      "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "影视 • 索尼[直连]",
-      "name": "[966KB/s|369ms|稳] 影视 • 索尼[直连]",
+      "name": "[1071KB/s|420ms|稳] 影视 • 索尼[直连]",
       "type": 0,
       "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
@@ -75,7 +66,7 @@
     },
     {
       "key": "美少女",
-      "name": "[954KB/s|316ms|稳] 美少女",
+      "name": "[1022KB/s|244ms|稳] 美少女",
       "type": 0,
       "api": "https://www.msnii.com/api/xml.php",
       "searchable": 1,
@@ -83,10 +74,19 @@
       "filterable": 0
     },
     {
-      "key": "如意资源网",
-      "name": "[945KB/s|909ms|稳] 如意资源网",
+      "key": "杏吧资源",
+      "name": "[1016KB/s|497ms|稳] 杏吧资源",
       "type": 0,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/",
+      "api": "https://xingba222.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "🎀红牛┃采集",
+      "name": "[889KB/s|1722ms|稳] 🎀红牛┃采集",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
